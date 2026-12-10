@@ -9,6 +9,7 @@ version: "1.0.0"
 date-released: "2026-12-10"
 license: MIT
 repository-code: "https://github.com/verifyhash/bw6-761-addition-chains"
+doi: "10.5281/zenodo.25050180"
 url: "https://verifyhash.com/research/bw6-761-addition-chains/"
 abstract: "Five constant-time addition chains for the BW6-761 base field (square root, inverse square root, cube root, inversion); 18 to 26 operations shorter than the chains in Consensys/gnark-crypto; with a zero-dependency Python verifier."
 keywords:

@@ -1,5 +1,7 @@
 # BW6-761 — Constant-Time Addition Chains for 761-Bit Base Field Inversion, Square Root, and Cube Root
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25050180.svg)](https://doi.org/10.5281/zenodo.25050180)
+
 Author: **VerifyHash** (<https://verifyhash.com>)  
 Date: 2026
 
@@ -34,6 +36,10 @@ python3 verify.py
 ```
 
 Checks all 5 `.acc` schedules and explicit `_steps.txt` chains from `{1}`, exact `(S, M)` counts, peak live registers, and 100 random 761-bit modular exponentiations per chain (`500/500` total) with zero external dependencies.
+
+## Cite
+
+VerifyHash (2026). *BW6-761: constant-time addition chains for base-field square root, cube root and inversion.* Zenodo. <https://doi.org/10.5281/zenodo.25050180>
 
 ## License
 
