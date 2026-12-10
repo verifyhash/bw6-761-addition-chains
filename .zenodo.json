@@ -1,0 +1,40 @@
+{
+  "title": "BW6-761: constant-time addition chains for base-field square root, cube root and inversion",
+  "upload_type": "software",
+  "description": "<p>Constant-time addition chains for five fixed exponentiations in the 761-bit base field of BW6-761, p = 0x122e824fb83ce0ad187c94004faff3eb926186a81d14688528275ef8087be41707ba638e584e91903cebaff25b423048689c8ed12f9fd9071dcd3dc73ebff2e98a116c25667a8f8160cf8aeeaf0a437e6913e6870000082f49d00000000008b.</p><p>Against the chains shipped in Consensys/gnark-crypto (generated with mmcloughlin/addchain v0.4.0; commit e2877ae): square root (p+1)/4 864 = 752 S + 112 M (gnark-crypto 883 = 753 S + 130 M); inverse square root (p-3)/4 865 = 756 S + 109 M (883 = 753 S + 130 M); cube root (2p+1)/9 860 = 754 S + 106 M (885 = 754 S + 131 M); cube-root helper (p-4)/9 858 = 753 S + 105 M (884 = 753 S + 131 M). Three of the four use no more squarings and fewer multiplications (cheaper at every S/M); the inverse square root is cheaper at every S/M &lt; 7. Also inversion p-2 865 = 758 S + 107 M (binary 1104). None of these lengths is proved optimal.</p><p>Contents: each chain in addchain-style notation (.acc), as an explicit step index list (*_steps.txt), and a zero-dependency Python verifier (verify.py) that rebuilds every chain from 1, checks operation counts, final exponents and peak live registers, and runs 100 modular checks per chain.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "addition chain",
+    "BW6-761",
+    "square root",
+    "cube root",
+    "Fermat inversion",
+    "constant-time",
+    "pairing-friendly curves",
+    "proof recursion",
+    "elliptic curve cryptography"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://verifyhash.com/research/bw6-761-addition-chains/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Consensys/gnark-crypto/tree/e2877ae1b6d32242e73372af127e5cd96d62cc46",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/mmcloughlin/addchain",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ],
+  "version": "1.0.0"
+}

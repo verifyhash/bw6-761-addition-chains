@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these addition chains, please cite them as below."
+title: "BW6-761: constant-time addition chains for base-field square root, cube root and inversion"
+type: software
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+version: "1.0.0"
+date-released: "2026-12-10"
+license: MIT
+repository-code: "https://github.com/verifyhash/bw6-761-addition-chains"
+url: "https://verifyhash.com/research/bw6-761-addition-chains/"
+abstract: "Five constant-time addition chains for the BW6-761 base field (square root, inverse square root, cube root, inversion); 18 to 26 operations shorter than the chains in Consensys/gnark-crypto; with a zero-dependency Python verifier."
+keywords:
+  - addition chain
+  - BW6-761
+  - square root
+  - cube root
+  - Fermat inversion
+  - constant-time
+  - pairing-friendly curves
+  - proof recursion
+  - elliptic curve cryptography
